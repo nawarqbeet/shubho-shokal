@@ -4,6 +4,6 @@
 :hae dada
 :na dada
 :hae dada
-:are na dada
-:hae dada
+:chup magi
+:nonono
 
